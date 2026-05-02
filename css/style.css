@@ -1,0 +1,730 @@
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Days One", sans-serif;
+}
+body {
+  font-family: "Days One", sans-serif;
+}
+::selection {
+  background-color: var(--main-color);
+}
+
+:root {
+  --main-color: #cbfe1c;
+}
+
+.text-main {
+  color: var(--main-color);
+}
+.bg-main {
+  background-color: var(--main-color);
+}
+.w-fit {
+  width: fit-content;
+}
+
+/* ! Header Section */
+
+.header {
+  background-image:
+    linear-gradient(#000000e0, #000000e0), url(../images/hero-bg.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  padding-top: 70px;
+}
+.head {
+  width: 80%;
+  font-size: 70px;
+}
+.paragraph {
+  width: 70%;
+  color: #5d5e61;
+}
+
+.start {
+  border: none;
+  border-radius: 10px;
+  background-color: var(--main-color);
+  transition: background-color 350ms;
+}
+.start:hover {
+  background-color: #84a80e;
+}
+
+.watch {
+  border-radius: 10px;
+  border: 3px solid var(--main-color);
+  background-color: transparent;
+  transition: 0.3s;
+}
+.watch:hover {
+  background-color: var(--main-color);
+  color: black;
+}
+
+.header-image {
+  width: 600px;
+  height: 400px;
+  margin-right: 50px;
+}
+.header-image img {
+  width: 100%;
+  height: 100%;
+
+  border: 3px solid var(--main-color);
+  border-radius: 10px;
+}
+.badge {
+  background-color: #0b0e13;
+  border: 1px solid #364153;
+  border-radius: 10px;
+  padding-inline: 30px;
+  padding-block: 20px;
+  bottom: 75px;
+  left: -25px;
+}
+
+.active-players {
+  color: #949ca9;
+}
+
+.header-image i {
+  width: 50px;
+}
+
+/* ! Navbar Section */
+.navbar {
+  background-color: #0b0e13;
+  border-bottom: 1px solid #1e2939;
+}
+.navbar .nav-link.active {
+  color: var(--main-color);
+}
+
+.nav-item a {
+  color: white;
+  margin-inline: 5px;
+  position: relative;
+  transition: 0.3s ease;
+}
+.nav-item a:hover {
+  color: var(--main-color);
+}
+.not i {
+  color: white;
+  transition: 0.3s;
+  cursor: pointer;
+}
+.not i:hover {
+  color: var(--main-color);
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.sign-in {
+  background-color: var(--main-color);
+  padding-inline: 20px;
+  padding-block: 5px;
+  border: 3px solid var(--main-color);
+  border-radius: 10px;
+  transition: 0.3s;
+}
+.sign-in:hover {
+  background-color: #93ba13;
+  border: 3px solid #93ba13;
+}
+
+/* ! Latest Games Section */
+.latest-games {
+  background: #0b0e13;
+}
+.line-text {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--main-color);
+}
+
+.line-text::before,
+.line-text::after {
+  content: "";
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #cbfe1c);
+}
+
+.line-text::after {
+  background: linear-gradient(to left, transparent, #cbfe1c);
+}
+
+.line-text::before {
+  margin-right: 10px;
+}
+.line-text::after {
+  margin-left: 10px;
+}
+.heading h2 {
+  font-size: 60px;
+}
+
+.image {
+  width: 400px;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 8px;
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+.image:hover {
+  border: 2px solid var(--main-color);
+}
+.image::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, transparent, rgba(207, 255, 40, 1));
+  opacity: 0; /* Hidden by default */
+  transition: opacity 0.3s ease;
+}
+.image:hover::after {
+  opacity: 1;
+}
+
+.image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.image:hover img {
+  transform: scale(1.05);
+}
+.heading-bottom h3 {
+  position: absolute;
+  bottom: -50px;
+  left: 10px;
+  width: 100%;
+  text-align: left;
+  color: black;
+  padding: 12px;
+  font-size: 20px;
+  transition: bottom 0.4s ease;
+}
+
+.image:hover .heading-bottom h3 {
+  bottom: 0;
+}
+
+.zelda h3 {
+  bottom: -100%;
+  position: absolute;
+  left: 10px;
+  width: 100%;
+  text-align: left;
+  color: black;
+  padding: 12px;
+  font-size: 20px;
+  transition: bottom 0.4s ease;
+}
+.image:hover .zelda h3 {
+  bottom: 0;
+}
+
+.tags span {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: black;
+  border-radius: 20px;
+  color: white;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: bold;
+  transform: translateY(-100%);
+  transition: transform 0.3s ease-in-out;
+}
+.tags span i {
+  color: var(--main-color);
+  margin-right: 5px;
+}
+.tag-1 {
+  margin-left: 10px;
+}
+.tag-2 {
+  margin-left: 32%;
+}
+
+.image:hover .tags span {
+  transform: translateY(0);
+  margin-top: 10px;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0);
+  transition: background-color 0.3s ease;
+}
+.carousal {
+  margin-left: auto;
+  margin-left: auto;
+}
+
+.carousal button {
+  width: 80px;
+  height: 30px;
+  font-size: 12px;
+  padding: 40px;
+  background-color: transparent;
+  border: 2px solid;
+  cursor: pointer;
+}
+.carousal:hover button {
+  border: 2px solid var(--main-color);
+}
+.carousal i {
+  font-size: 25px;
+}
+.carousal button:hover i {
+  color: var(--main-color);
+}
+
+.view {
+  border-radius: 5px;
+  border: 3px solid var(--main-color);
+  background-color: transparent;
+  transition: 0.3s;
+  padding-block: 15px;
+  padding-inline: 20px;
+}
+.view:hover {
+  background-color: var(--main-color);
+  color: black;
+}
+
+/* ! What We Do Section  */
+.what-we-do {
+  background: #0b0e13;
+}
+
+.what-we-do::after {
+  content: "";
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #cbfe1c);
+}
+.heading-2 {
+  font-size: 55px;
+}
+.col {
+  background-color: #1a1a1a;
+  padding-inline: 50px;
+  padding-block: 60px;
+  border-radius: 10px;
+  border: 1px solid #1e2939;
+  transition: 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+.col:hover {
+  border: 1px solid var(--main-color);
+}
+.top-left {
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  background-color: var(--main-color);
+  color: white;
+  padding: 8px 12px;
+  font-size: 14px;
+  display: block;
+  border-radius: 0% 100% 100% 0% / 0% 0% 100% 100%;
+  transition: 0.3s ease;
+}
+.col:hover .top-left {
+  top: 10px;
+  left: 10px;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.bottom-right {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  background-color: var(--main-color);
+  color: white;
+  padding: 8px 12px;
+  font-size: 14px;
+  display: block;
+  border-radius: 100% 0% 100% 0% / 100% 100% 0% 0%;
+  transition: 0.3s ease;
+}
+.col:hover .bottom-right {
+  bottom: 10px;
+  right: 10px;
+  animation: fadeIn 0.3s ease-in-out;
+}
+.col h3 {
+  font-size: 25px;
+}
+.icon {
+  background-color: #1e2939;
+  border-radius: 10px;
+}
+.col:hover .icon {
+  background-color: var(--main-color);
+}
+.col:hover .icon i {
+  color: black;
+}
+
+.cartoon {
+  width: 300px;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 10px;
+  border: 1px solid #1e2939;
+  transition: 0.3s;
+}
+
+.cartoon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.soura {
+  background-color: #1a1a1a;
+  padding-inline: 50px;
+  padding-block: 60px;
+  border-radius: 10px;
+  border: 1px solid #1e2939;
+  transition: 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+/* !Sponsors Section */
+
+.picture img {
+  width: 100px;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+/* !Team Members Section */
+.team-members {
+  background: #0b0e13;
+}
+.meet {
+  color: #848c98;
+}
+.member {
+  width: 300px;
+  height: 350px;
+  overflow: hidden;
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+.member::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transition: height 0.8s ease;
+  pointer-events: none;
+}
+.member:hover::after {
+  height: 0;
+}
+
+.member img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+
+  transition: 0.3s;
+  display: block;
+}
+.member img:hover {
+  filter: grayscale(0%);
+}
+.backdrop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: grayscale(100%);
+  transition: height 0.8s ease;
+}
+.member:hover .backdrop {
+  height: 0%;
+}
+.member:hover .game {
+  color: var(--main-color);
+}
+.member:hover .character {
+  color: var(--main-color);
+}
+.text-overlay {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  color: white;
+  font-size: 20px;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-align: start;
+}
+.text-overlay h3 {
+  font-size: 20px;
+
+  width: 80%;
+}
+.character {
+  position: absolute;
+  bottom: 70px;
+  right: 10px;
+  color: white;
+  font-size: 18px;
+  transform: rotate(90deg);
+}
+.game {
+  font-size: 13px;
+  margin-bottom: 1px;
+}
+.champion {
+  margin-top: 0;
+  font-size: 10px;
+  color: #b2b2b2;
+}
+
+/* !Contact Section */
+.contact {
+  background: #0f1420;
+}
+.contact-team {
+  width: 45%;
+}
+.part {
+  background-color: #1e2939;
+  padding: 30px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+}
+.social {
+  background: linear-gradient(to right, #cbfe1c, rgb(76, 252, 76));
+  padding: 30px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+}
+.social i {
+  font-size: 20px;
+}
+.icons {
+  padding: 12px 12px;
+}
+.iconic {
+  background-color: var(--main-color);
+  padding: 20px 18px;
+}
+.iconic i {
+  font-size: 25px;
+}
+.address {
+  color: #99a1af;
+}
+form {
+  width: 45%;
+  background-color: #1e2939;
+  border-radius: 10px;
+}
+.data h3 {
+  font-weight: 800;
+}
+.data label {
+  color: #a3a9b2;
+  font-weight: 700;
+}
+.first-data input {
+  width: 240px;
+  padding: 10px;
+  background-color: #364153;
+  border: 1px solid #616b7c;
+  border-radius: 5px;
+}
+.first-data input:focus {
+  border: 2px solid var(--main-color);
+  background-color: #364153;
+}
+
+.second-data input {
+  width: 500px;
+  padding: 10px;
+  background-color: #364153;
+  border: 1px solid #616b7c;
+  border-radius: 5px;
+}
+.second-data input:focus {
+  border: 2px solid var(--main-color);
+  background-color: #364153;
+}
+.third-data {
+  width: 500px;
+  padding: 10px;
+}
+.third-data select {
+  background-color: #364153;
+  border: 1px solid #616b7c;
+  border-radius: 5px;
+  color: white;
+}
+
+.third-data select:focus {
+  border: 2px solid var(--main-color);
+  background-color: #364153;
+}
+
+.fourth-data {
+  width: 500px;
+  padding: 10px;
+}
+.fourth-data textarea {
+  background-color: #364153;
+  border: 1px solid #616b7c;
+  border-radius: 5px;
+  color: white;
+}
+
+.fourth-data textarea:focus {
+  border: 2px solid var(--main-color);
+  background-color: #364153;
+}
+
+.fifth-data input {
+  padding: 10px;
+  background-color: white;
+  border: 1px solid #616b7c;
+  border-radius: 5px;
+}
+.fifth-data input:focus {
+  border: 2px solid var(--main-color);
+  background-color: blue;
+}
+.btn {
+  width: 500px;
+  padding: 15px;
+  background-color: var(--main-color);
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+}
+
+.btn:hover {
+  background-color: #84a80e;
+}
+hr {
+  background-color: #616b7c;
+  margin-top: 30px;
+}
+.title-2 {
+  font-size: 14px;
+  color: #616b7c;
+}
+.feature {
+  margin-right: 100px;
+}
+
+/* !Footer Section  */
+.footer {
+  background: #000000;
+}
+.footer hr {
+  border: 1px solid #5d79a2;
+}
+.game-arena {
+  width: 25%;
+}
+.game-arena p {
+  color: #99a1af;
+  width: 90%;
+}
+.social-links i {
+  color: #616b7c;
+  font-size: 20px;
+  margin-right: 10px;
+}
+.social-links i:hover {
+  color: var(--main-color);
+}
+.tournaments {
+  margin-left: 200px;
+}
+.support {
+  margin-left: 200px;
+}
+.games li {
+  margin-bottom: 10px;
+}
+.tournaments li {
+  margin-bottom: 10px;
+}
+.support li {
+  margin-bottom: 10px;
+}
+.games a {
+  text-decoration: none;
+  color: #99a1af;
+}
+.tournaments a {
+  text-decoration: none;
+  color: #99a1af;
+}
+.support a {
+  text-decoration: none;
+  color: #99a1af;
+}
+.games a:hover {
+  color: var(--main-color);
+}
+.tournaments a:hover {
+  color: var(--main-color);
+}
+.support a:hover {
+  color: var(--main-color);
+}
+.bottom-footer {
+  padding-bottom: 70px;
+}
+.bottom-footer p {
+  color: #99a1af;
+}
+.bottom-footer a {
+  text-decoration: none;
+  color: #99a1af;
+}
+.bottom-footer a:hover {
+  color: var(--main-color);
+}
